@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biografía Profesional</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+body{
+scroll-behavior:smooth;
+transition:0.4s;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(120deg,#0d6efd,#6f42c1);
+color:white;
+}
+
+/* TIMELINE estilo Apple */
+
+.timeline{
+display:flex;
+overflow-x:auto;
+gap:30px;
+padding:20px;
+}
+
+.timeline-card{
+min-width:250px;
+border-radius:15px;
+padding:20px;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.timeline-card:hover{
+transform:scale(1.05);
+}
+
+/* GALERIA */
+
+.gallery img{
+cursor:pointer;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.07);
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:28px;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* DARK MODE */
+
+@media (prefers-color-scheme: dark){
+
+body{
+background:#121212;
+color:white;
+}
+
+.card{
+background:#1e1e1e;
+color:white;
+}
+
+.timeline-card{
+background:#1e1e1e;
+}
+
+.navbar{
+background:#000 !important;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand">Biografía</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#inicio">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#biografia">Biografía</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#logros">Logros</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#galeria">Galería</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contacto">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section id="inicio" class="hero">
+
+<div data-aos="zoom-in">
+
+<h1 class="display-3">EL Parte coyas</h1>
+
+<p class="lead">
+Empresario, ingeniero e innovador tecnológico
+</p>
+
+<a href="#biografia" class="btn btn-light btn-lg mt-3">
+Explorar Biografía
+</a>
+
+</div>
+
+</section>
+
+<!-- TIMELINE ESTILO NETFLIX -->
+
+<section id="biografia" class="container py-5">
+
+<h2 class="text-center mb-4" data-aos="fade-up">
+Línea de Tiempo
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-card" data-aos="fade-right">
+
+<h5>1971</h5>
+<p>Nace en Pretoria, Sudáfrica.</p>
+
+</div>
+
+<div class="timeline-card" data-aos="fade-right">
+
+<h5>1995</h5>
+<p>Funda la empresa Zip2.</p>
+
+</div>
+
+<div class="timeline-card" data-aos="fade-right">
+
+<h5>2002</h5>
+<p>Funda SpaceX.</p>
+
+</div>
+
+<div class="timeline-card" data-aos="fade-right">
+
+<h5>2004</h5>
+<p>Se une a Tesla Motors.</p>
+
+</div>
+
+<div class="timeline-card" data-aos="fade-right">
+
+<h5>2022</h5>
+<p>Compra Twitter.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LOGROS -->
+
+<section id="logros" class="bg-light py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5" data-aos="fade-up">
+Logros
+</h2>
+
+<div class="row">
+
+<div class="col-md-4" data-aos="flip-left">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h5>Tesla</h5>
+<p>Revolución de los autos eléctricos.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4" data-aos="flip-left">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h5>SpaceX</h5>
+<p>Exploración espacial privada.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4" data-aos="flip-left">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h5>Starlink</h5>
+<p>Internet satelital global.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERIA CON MODAL -->
+
+<section id="galeria" class="container py-5">
+
+<h2 class="text-center mb-5" data-aos="fade-up">
+Galería
+</h2>
+
+<div class="row gallery">
+
+<div class="col-md-4 mb-4">
+
+<img src="https://picsum.photos/400?1" class="img-fluid rounded shadow"
+data-bs-toggle="modal" data-bs-target="#img1">
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<img src="https://picsum.photos/400?2" class="img-fluid rounded shadow"
+data-bs-toggle="modal" data-bs-target="#img2">
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<img src="https://picsum.photos/400?3" class="img-fluid rounded shadow"
+data-bs-toggle="modal" data-bs-target="#img3">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MODALS IMAGENES -->
+
+<div class="modal fade" id="img1">
+
+<div class="modal-dialog modal-dialog-centered modal-lg">
+
+<div class="modal-content">
+
+<img src="https://picsum.photos/900?1">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="modal fade" id="img2">
+
+<div class="modal-dialog modal-dialog-centered modal-lg">
+
+<div class="modal-content">
+
+<img src="https://picsum.photos/900?2">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="modal fade" id="img3">
+
+<div class="modal-dialog modal-dialog-centered modal-lg">
+
+<div class="modal-content">
+
+<img src="https://picsum.photos/900?3">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="py-5 bg-dark text-white">
+
+<div class="container">
+
+<h2 class="text-center mb-4">
+Contacto
+</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<form>
+
+<input class="form-control mb-3" placeholder="Nombre">
+
+<input class="form-control mb-3" type="email" placeholder="Correo">
+
+<textarea class="form-control mb-3" rows="4" placeholder="Mensaje"></textarea>
+
+<button class="btn btn-primary w-100">
+Enviar mensaje
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="text-center py-3">
+
+<p>Proyecto Desarrollo Web 2026</p>
+
+</footer>
+
+<!-- BOTON WHATSAPP -->
+
+<a class="whatsapp" href="https://wa.me/573053742411" target="_blank">
+
+💬
+
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+</script>
+
+</body>
+
+</html>
